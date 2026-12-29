@@ -10,19 +10,29 @@
 > 安装指南列出了 Windows、Linux 和 macOS 的九种构建目标，方便按系统和芯片选包。
 <!-- /lw-latest -->
 
-![LW Tools 工作台的消息趋势、账号在线状态和平台切换界面](assets/brand/cover-wide.png)
+## 看消息趋势
 
-> 画面使用演示数据。QQ 通过外部驱动接入，可用平台取决于实际连接的[平台驱动](docs/channels.md)。
+展览临近，咨询集中在哪几天？在[工作台概览](docs/messages.md)切换近 7 天和近 30 天，比较每天收到和发出的消息量。
 
-## 从一条开幕通知开始
+![在概览中切换近 7 天和近 30 天的收发趋势](assets/gifs/overview.gif)
 
-活动快开始了，群里说的开幕时间是几点？提醒插件把通知发出去了吗？
+## 确认账号在线
 
-1. 在[账号管理](docs/accounts.md)确认负责活动的账号正在运行。
-2. 在[消息日志](docs/messages.md)搜索 `展览`，打开原文，核对周六上午十点的开幕时间。
-3. 已接入提醒插件时，在[调用记录](docs/plugins.md)按插件 ID 查找对应任务，核对时间和返回结果。
+打开[账号管理](docs/accounts.md)，检查负责活动通知的账号是否正在运行。画面使用演示数据，QQ 通过[外部平台驱动](docs/channels.md)接入。
 
-[看消息搜索动图](assets/gifs/messages.gif)　·　[看插件调用动图](assets/gifs/plugins.gif)　·　[浏览全部演示](assets/README.md)
+![在账号管理中切换平台并查看各账号的运行状态](assets/gifs/accounts.gif)
+
+## 找到开幕通知
+
+在[消息日志](docs/messages.md)里搜索 `展览`，打开群里的通知原文，确认开幕时间是周六上午十点。
+
+![搜索展览并打开对应的开幕通知](assets/gifs/messages.gif)
+
+## 核对提醒结果
+
+提醒插件执行成功了吗？在[插件调用记录](docs/plugins.md)里按插件 ID 筛选，核对调用时间和返回结果。
+
+![按插件筛选调用记录并查看执行结果](assets/gifs/plugins.gif)
 
 ## 获取与授权
 

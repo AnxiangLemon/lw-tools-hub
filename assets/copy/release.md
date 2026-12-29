@@ -10,6 +10,6 @@
 
 LW Tools 可管理微信账号和 Telegram 机器人，支持通过驱动接入更多平台。开发者可以使用 Go、Python 或 Rust 编写插件，也可以通过 MCP 授权 AI 助手只读查询指定账号的消息。
 
-[查看四张功能动图](../README.md)　·　[阅读快速上手指南](../../docs/quick-start.md)　·　[通过 Telegram 咨询获取与授权](https://t.me/Mecury0701)
+[查看四张功能动图](../../README.md)　·　[阅读快速上手指南](../../docs/quick-start.md)　·　[通过 Telegram 咨询获取与授权](https://t.me/Mecury0701)
 
 LW Tools 主程序闭源，使用需要授权。图中的账号、消息和统计均为演示数据。QQ 通过外部驱动接入，可用平台取决于实际连接的驱动。
