@@ -1,0 +1,36 @@
+# 只跟踪逐项核准的文档、反馈模板和宣传成品。
+# 增加公开文件时，在对应分组写入完整相对路径。
+*
+!*/
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/FAQ.md
+!/docs/quick-start.md
+!/docs/installation.md
+!/docs/accounts.md
+!/docs/messages.md
+!/docs/plugins.md
+!/docs/channels.md
+!/docs/mcp.md
+!/docs/backup.md
+!/.github/ISSUE_TEMPLATE/bug_report.md
+!/.github/ISSUE_TEMPLATE/feature_request.md
+!/assets/README.md
+!/assets/copy/release.md
+!/assets/copy/social.txt
+!/assets/brand/icon.png
+!/assets/brand/cover-wide.png
+!/assets/brand/cover-tall.png
+!/assets/images/accounts.png
+!/assets/gifs/accounts.gif
+!/assets/images/messages.png
+!/assets/gifs/messages.gif
+!/assets/images/overview.png
+!/assets/gifs/overview.gif
+!/assets/images/plugins.png
+!/assets/gifs/plugins.gif
+
+# 本机预览及维护笔记
+/.local/
+/预览.html
