@@ -8,6 +8,8 @@
 
 ## v0.3.10
 
+[下载本版的程序包](https://github.com/AnxiangLemon/lw-tools-hub/releases/tag/v0.3.10)
+
 - 安装指南列出了 Windows、Linux 和 macOS 的九种构建目标，方便按系统和芯片选包。
 - 补充 SHA-256 校验步骤，方便在解压前确认文件是否完整。
 - 整理了 Windows 运行库、Linux 系统依赖和 Mac 签名情况，并补充升级前的备份提醒。

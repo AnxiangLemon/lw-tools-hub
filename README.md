@@ -5,7 +5,7 @@
 **[获取与授权](https://t.me/Mecury0701)**　·　**[快速上手](docs/quick-start.md)**　·　[动图与海报](assets/README.md)　·　[常见问题](FAQ.md)
 
 <!-- lw-latest -->
-> **适用版本 v0.3.10**　·　[安装指南](docs/installation.md)　·　[更新日志](CHANGELOG.md)
+> **最新版本 v0.3.10**　·　[下载本版](https://github.com/AnxiangLemon/lw-tools-hub/releases/tag/v0.3.10)　·　[安装指南](docs/installation.md)　·　[更新日志](CHANGELOG.md)
 >
 > 安装指南列出了 Windows、Linux 和 macOS 的九种构建目标，方便按系统和芯片选包。
 <!-- /lw-latest -->

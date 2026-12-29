@@ -2,27 +2,27 @@
 
 # 安装与部署
 
-LW Tools 在运行程序的机器上启动服务，管理页面用浏览器打开。先看[更新日志](../CHANGELOG.md)，再按下表核对系统和芯片。请通过 [Telegram 联系人 @Mecury0701](https://t.me/Mecury0701) 咨询获取与授权。程序文件名中的 `<版本>` 表示实际版本号。
+LW Tools 在运行程序的机器上启动服务，管理页面用浏览器打开。先看[更新日志](../CHANGELOG.md)，再按下表核对系统和芯片，或到[对应版本的 Releases 页面](https://github.com/AnxiangLemon/lw-tools-hub/releases/tag/v0.3.10)选择附件。请通过 [Telegram 联系人 @Mecury0701](https://t.me/Mecury0701) 咨询获取与授权。程序文件名中的 `<版本>` 表示实际版本号。
 
 ## 按系统和芯片选包
 
 以下是 0.3.10 的构建目标。文件名包含系统和架构，例如 `lw-tools-0.3.10-windows-x64.zip`。Windows 使用 ZIP，Linux 和 macOS 使用 tar.gz。以实际取得的版本和配套说明为准。
 
-| 系统 | 你的设备或运行环境 | 文件名中的标识 |
+| 系统 | 你的设备或运行环境 | 下载 v0.3.10 |
 | --- | --- | --- |
-| Windows | Intel 或 AMD，64 位 Windows | `windows-x64` |
-| Windows | ARM64 Windows | `windows-arm64` |
-| Windows | 32 位 x86 Windows | `windows-x86` |
-| Linux | x86_64 / amd64 | `linux-x64` |
-| Linux | aarch64 / arm64 | `linux-arm64` |
-| Linux | ARMv7，32 位硬浮点系统（armhf） | `linux-armv7` |
-| macOS | Apple 芯片，如 M 系列 | `macos-arm64` |
-| macOS | Intel Mac | `macos-x64` |
-| macOS | 两种 Mac 共用一份程序 | `macos-universal` |
+| Windows | Intel 或 AMD，64 位 Windows | [`windows-x64`](https://github.com/AnxiangLemon/lw-tools-hub/releases/download/v0.3.10/lw-tools-0.3.10-windows-x64.zip) |
+| Windows | ARM64 Windows | [`windows-arm64`](https://github.com/AnxiangLemon/lw-tools-hub/releases/download/v0.3.10/lw-tools-0.3.10-windows-arm64.zip) |
+| Windows | 32 位 x86 Windows | [`windows-x86`](https://github.com/AnxiangLemon/lw-tools-hub/releases/download/v0.3.10/lw-tools-0.3.10-windows-x86.zip) |
+| Linux | x86_64 / amd64 | [`linux-x64`](https://github.com/AnxiangLemon/lw-tools-hub/releases/download/v0.3.10/lw-tools-0.3.10-linux-x64.tar.gz) |
+| Linux | aarch64 / arm64 | [`linux-arm64`](https://github.com/AnxiangLemon/lw-tools-hub/releases/download/v0.3.10/lw-tools-0.3.10-linux-arm64.tar.gz) |
+| Linux | ARMv7，32 位硬浮点系统（armhf） | [`linux-armv7`](https://github.com/AnxiangLemon/lw-tools-hub/releases/download/v0.3.10/lw-tools-0.3.10-linux-armv7.tar.gz) |
+| macOS | Apple 芯片，如 M 系列 | [`macos-arm64`](https://github.com/AnxiangLemon/lw-tools-hub/releases/download/v0.3.10/lw-tools-0.3.10-macos-arm64.tar.gz) |
+| macOS | Intel Mac | [`macos-x64`](https://github.com/AnxiangLemon/lw-tools-hub/releases/download/v0.3.10/lw-tools-0.3.10-macos-x64.tar.gz) |
+| macOS | 两种 Mac 共用一份程序 | [`macos-universal`](https://github.com/AnxiangLemon/lw-tools-hub/releases/download/v0.3.10/lw-tools-0.3.10-macos-universal.tar.gz) |
 
 Windows 在「设置 → 系统 → 系统信息」查看系统类型。Mac 可在「关于本机」确认芯片。Linux 可用 `uname -m` 查看架构，并用 `getconf LONG_BIT` 核对用户空间位数。即使设备装有 64 位 ARM 芯片，32 位系统也应按实际用户空间选择。
 
-如果随包提供了 `SHA256SUMS.txt`，解压前请比对所选压缩包的 SHA-256。Windows 用 PowerShell 的 `Get-FileHash`，Linux 用 `sha256sum`，macOS 用 `shasum -a 256`，命令后跟压缩包文件名。摘要不一致时请停止操作并重新获取文件。
+下载同版的 [SHA256SUMS.txt](https://github.com/AnxiangLemon/lw-tools-hub/releases/download/v0.3.10/SHA256SUMS.txt)，解压前请比对所选压缩包的 SHA-256。Windows 用 PowerShell 的 `Get-FileHash`，Linux 用 `sha256sum`，macOS 用 `shasum -a 256`，命令后跟压缩包文件名。摘要不一致时请停止操作并重新获取文件。
 
 > 首次安装请将压缩包完整解压到单独的可写目录。已有数据时先[停机备份](backup.md)，再让新版沿用原数据目录。每个版本的解压目录相互独立，直接运行新目录里的程序可能看到空白工作台。
 
